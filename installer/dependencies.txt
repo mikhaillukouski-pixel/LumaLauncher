@@ -1,0 +1,17 @@
+BF19510145178DF82CD3BD37EDD514C13F411531EC5545299FD3ABCBC98FE7C2 libs https://repo.maven.apache.org/maven2/org/joml/joml/1.10.8/joml-1.10.8.jar
+B99D07307CCAB60BA1EC5572D1CCE7A6936C5FD664CC70EB54091602C322470D libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.4/lwjgl-3.3.4-natives-windows.jar
+6844FF591A4FA4175136416EB1D93EDE336224FE3E2026FF29993A93A000B169 libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.4/lwjgl-3.3.4.jar
+85348D9687B12837F9DEA77DE2BC854D3D93C31FCB6D30A84DC54CC9CEAC9C5D libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.4/lwjgl-glfw-3.3.4-natives-windows.jar
+00BEF976DC83DD4FDB2CB8DCE4E37C7912671698E4C9765511FCBE3A823071AF libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.4/lwjgl-glfw-3.3.4.jar
+1CF72C57CDF66B810562555FA8704F027ED516346B6807B8909B5465E81702EC libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.4/lwjgl-opengl-3.3.4-natives-windows.jar
+ED0F3D6A2AA564C672C59B9A51343FF2CB657BF6F5E3C8B8B96C04B42616D529 libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.4/lwjgl-opengl-3.3.4.jar
+4ADE9E21303501CE7490802EE8B9C829A8F8A7D56F6D1323CB9A107880191730 libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-stb/3.3.4/lwjgl-stb-3.3.4-natives-windows.jar
+E1916B911844E62C7E71A0AFA6BB3D3EE7DED329FD7A9F014C551E4AC266D2F1 libs https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-stb/3.3.4/lwjgl-stb-3.3.4.jar
+ED825D10AB1399C8C0CB669E688CF0C8C82629B4C8399B58352B68E92CA10FCB launcher/loader https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar
+DEDE75A21306B65974ECD8F87114FF6970F09FB794157A4CA09AB25C888C2BFC launcher/loader https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar
+6D0ABEFB7CBF972EA16EDB37EC14835372505063A45F976AB7EA889ED9497895 launcher/loader https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar
+3DFB0D5B6A106CD40B5B250E39935FBF2F927F4477546A5369A3AC609CF0506B launcher/loader https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar
+1BB99D091FBA2597DC6D51193E9BBCF0D8447E7ED96BD8F0198B18152F09655C launcher/loader https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar
+73EED8C34BBAD0320A2A3CBA5346351E822F74F82B3F3C060574068474132958 launcher/loader https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar
+9E90EFEC71D2BAD5B96C9089F019D14A8603227D3C5F408D12F53FAE89D99D41 launcher/loader https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar
+
