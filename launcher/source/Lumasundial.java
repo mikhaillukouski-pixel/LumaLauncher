@@ -1,0 +1,1 @@
+package luma.mods; import javacraft.*; public class Lumasundial implements net.fabricmc.api.ClientModInitializer { public void onInitializeClient(){ModHud.add(0xffc667,g->{long t=Math.floorMod(g.world.time+6000,24000);return "Время  "+t/1000+":"+String.format("%02d",t%1000*60/1000);});} }

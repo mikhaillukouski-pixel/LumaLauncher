@@ -1,0 +1,1 @@
+package luma.mods; import javacraft.*; public class Lumacompass implements net.fabricmc.api.ClientModInitializer { public void onInitializeClient(){ModHud.add(0x65f4c9,g->"XYZ  "+(int)Math.floor(g.player.x)+" / "+(int)Math.floor(g.player.y)+" / "+(int)Math.floor(g.player.z));} }

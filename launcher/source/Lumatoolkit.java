@@ -1,0 +1,1 @@
+package luma.mods; import javacraft.*; public class Lumatoolkit implements net.fabricmc.api.ClientModInitializer { public void onInitializeClient(){ModHud.add(0xa8baff,g->{var s=g.player.held();if(Item.empty(s)||Item.maxDamage[s.id]<=0)return null;int n=Item.maxDamage[s.id];return "Прочность  "+(n-s.damage)+" / "+n;});} }
